@@ -1,0 +1,12 @@
+{:deps
+ {poly/log {:local/root "../../components/log"}
+  poly/mllp {:local/root "../../components/mllp"}
+  poly/hl7-client {:local/root "../../components/hl7-client"}}
+
+ :aliases
+ {:test {:extra-paths ["test-resources"]
+         :extra-deps  {polylith-kaocha/kaocha-wrapper
+                       {:git/url "https://github.com/imrekoszo/polylith-kaocha"
+                        :git/tag "v0.8.6"
+                        :git/sha "7282409"
+                        :deps/root "projects/kaocha-wrapper"}}}}}
