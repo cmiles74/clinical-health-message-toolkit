@@ -1,6 +1,6 @@
 # Minimum Low Level Protocol (MLLP) Reader and Writer
 
-This component provides functions for reading and writing messages that are
+This project provides functions for reading and writing messages that are
 wrapped in the [Minimum Low Level Protocol (MLLP)][mllp].
 
 [![Clojars Project](https://img.shields.io/clojars/v/org.clojars.cmiles74/mllp.svg)](https://clojars.org/org.clojars.cmiles74/mllp)
@@ -16,7 +16,7 @@ First add the dependency to your project. If you are using Clojure `tools.deps`,
 You can now open a REPL for your project and import the `interface` namespace, that's where most of the good stuff lives.
 
 ```clojure
-user> (require '[com.nervestaple.clinical.mllp.interface :as parser])
+user> (require '[com.nervestaple.clinical.mllp.interface :as mllp])
 nil
 ```
 
@@ -25,6 +25,8 @@ Now you can write an MLLP wrapped message to your output stream or read one from
 ```clojure
 (mllp/write-stream out-stream "1970's tech is the best!")
 ```
+
+More detailed information may be found in the component package.
 
 ## Building
 

@@ -4,7 +4,7 @@ This  project provides our clinical health message ([HL7 Messaging v2][hl7v2]) p
 
 [![Clojars Project](https://img.shields.io/clojars/v/org.clojars.cmiles74/message-parser.svg)](https://clojars.org/org.clojars.cmiles74/message-parser)
 
-[![cljdoc badge](https://cljdoc.org/badge/org.clojars.cmiles74/message-parser)](https://cljdoc.org/d/org.clojars.cmiles74/message-parser)
+[![cljdoc badge](https://cljdoc.org/badge/org.clojars.cmiles74/mllp)](https://cljdoc.org/d/org.clojars.cmiles74/message-parser)
 
 ## Usage
 

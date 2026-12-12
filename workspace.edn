@@ -11,18 +11,24 @@
  :projects {"development"
             {:alias "dev"}
 
-            "message-parser"
-            {:alias "parser"
+            "message-intermediate"
+            {:alias "intermed"
              :test
              {:polylith-kaocha/config-resource "tests.edn"}}
 
-            "message-intermediate"
-            {:alias "intermed"
+            "message-parser"
+            {:alias "parser"
              :test
              {:polylith-kaocha/config-resource "tests.edn"}}
 
             "mllp"
             {:alias "mllp"
              :necessary ["mllp"]
+             :test
+             {:polylith-kaocha/config-resource "tests.edn"}}
+
+            "hl7-client"
+            {:alias "hl7-client"
+             :necessary ["hl7-client"]
              :test
              {:polylith-kaocha/config-resource "tests.edn"}}}}
