@@ -1,9 +1,9 @@
 (ns com.nervestaple.clinical.hl7-client.core
   (:require
    [clojure.string :as string]
-   [luminare.highfive.log.interface :as log]
-   [luminare.highfive.mllp-reader.interface :as mllp]
-   [luminare.highfive.hl7-client.persistent :as persistent])
+   [com.nervestaple.clinical.log.interface :as log]
+   [com.nervestaple.clinical.mllp.interface :as mllp]
+   [com.nervestaple.clinical.hl7-client.persistent :as persistent])
   (:import
    [java.io BufferedReader InputStreamReader]
    [java.net Socket]))

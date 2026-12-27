@@ -1,7 +1,7 @@
 (ns com.nervestaple.clinical.hl7-client.interface-test
   (:require
    [clojure.string :as string]
-   [clojure.test :as test :refer :all]
+   [clojure.test :refer [deftest is testing]]
    [com.nervestaple.clinical.hl7-client.interface :as hl7-client]
    [com.nervestaple.clinical.socket-server.interface :as socket-server]
    [com.nervestaple.clinical.hl7-socket.interface :as hl7-socket]

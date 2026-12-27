@@ -1,7 +1,7 @@
 (ns com.nervestaple.clinical.hl7-client.interface
   (:require
-   [luminare.highfive.hl7-client.core :as core]
-   [luminare.highfive.hl7-client.persistent :as persistent]))
+   [com.nervestaple.clinical.hl7-client.core :as core]
+   [com.nervestaple.clinical.hl7-client.persistent :as persistent]))
 
 (defn create-persistent-client
   "Accepts a TCP server host name and port, the number of milliseconds to pause
