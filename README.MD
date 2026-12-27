@@ -20,7 +20,7 @@ The following projects make up this larger Polylith project.
 - [Message Parser](projects/message-parser/README.MD) - Parses and serializes [HL7v2 Messaging messages][hl7v2]
 - [Intermediate Format](projects/message-intermediate/README.MD) - Transforms [HL7v2 Messaging messages][hl7v2] into our intermediate format and back again
 - [MLLP Reader and Writer](projects/mllp/README.md) - Read and write messages wrapped with the [Minimum Low Level Protocol (MLLP)][mllp]
-- [Clinical Messaging Client][projects/hl7-client/README.MD] - Functions for connecting to Hl7v2 Messaging servers and sending or receiving messages wrapped with the [Minimum Low Level Protocol (MLLP)][mllp]
+- [Clinical Messaging Client](projects/hl7-client/README.MD) - Functions for connecting to Hl7v2 Messaging servers and sending or receiving messages wrapped with the [Minimum Low Level Protocol (MLLP)][mllp]
 
 ## Development
 
@@ -95,7 +95,7 @@ At this time the `poly test...` tool is hard-wired such that it doesn't pickup t
 
 ## Deployment
 
-We also provide a build target that will deploy a particular project out to Clojars. You will need to have the environment variables `CLOJARS_USERNAME` and `CLOJARS_PASSSWORD` set in your shell's environment.
+We also provide a build target that will deploy a particular project out to Clojars. You will need to have the environment variables `CLOJARS_USERNAME` and `CLOJARS_PASSSWORD` set in your shell's environment. Remember that the password should be your deployment token, not your Clojars account password.
 
     clj -T:build deploy :project message-intermediate
 

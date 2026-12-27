@@ -10,7 +10,7 @@ This project provides functions for connecting to HL7 v2 Messaging servers and s
 
 First add the dependency to your project. If you are using Clojure `tools.deps`, you'll add something like the line below to your `deps.clj.` file. Remember to check the badge above or the Clojars website for the newest stable version.
 
-    org.clojars.cmiles74/hl7-client {:mvn/version "1.2"}
+    org.clojars.cmiles74/hl7-client {:mvn/version "1.3"}
 
 You can now open a REPL for your project and import the `interface` namespace, that's where most of the good stuff lives.
 
