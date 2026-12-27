@@ -3,10 +3,13 @@
   {:extra-paths ["development/src"]
    :extra-deps
    {;; components
+    poly/hl7-client {:local/root "components/hl7-client"}
+    poly/hl7-socket {:local/root "components/hl7-socket"}
     poly/log {:local/root "components/log"}
-    poly/message-parser {:local/root "components/message-parser"}
     poly/message-intermediate {:local/root "components/message-intermediate"}
+    poly/message-parser {:local/root "components/message-parser"}
     poly/mllp {:local/root "components/mllp"}
+    poly/socket-server {:local/root "components/socket-server"}
 
     ;; bases
     poly/message-parser-lib {:local/root "bases/message-parser-lib"}

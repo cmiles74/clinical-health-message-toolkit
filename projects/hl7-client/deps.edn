@@ -1,7 +1,10 @@
 {:deps
- {poly/log {:local/root "../../components/log"}
+ {poly/hl7-client {:local/root "../../components/hl7-client"}
+  poly/hl7-socket {:local/root "../../components/hl7-socket"}
+  poly/log {:local/root "../../components/log"}
+  poly/message-parser {:local/root "../../components/message-parser"}
   poly/mllp {:local/root "../../components/mllp"}
-  poly/hl7-client {:local/root "../../components/hl7-client"}}
+  poly/socket-server {:local/root "../../components/socket-server"}}
 
  :aliases
  {:test {:extra-paths ["test-resources"]

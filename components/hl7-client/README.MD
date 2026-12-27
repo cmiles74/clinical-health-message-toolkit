@@ -1,4 +1,4 @@
-# Clinical Health Message Client
+# Clinical Health Messaging Client
 
 This component provides a client that may be used to communicate with an HL7
 v2.x messaging interface over TCP. It will take care of wrapping the message in
