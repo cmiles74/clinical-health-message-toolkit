@@ -8,6 +8,8 @@ This project contains all of the bits and pieces that make up the our Clinical H
 
 [![Clojars Project](https://img.shields.io/clojars/v/org.clojars.cmiles74/mllp.svg)](https://clojars.org/org.clojars.cmiles74/mllp)
 
+[![Clojars Project](https://img.shields.io/clojars/v/org.clojars.cmiles74/hl7-client.svg)](https://clojars.org/org.clojars.cmiles74/hl7-client)
+
 We are also working on some more interactive documentation, it's a work in projects.
 
 - [Clinical Health Message Toolkit][gh-pages]
@@ -18,6 +20,7 @@ The following projects make up this larger Polylith project.
 - [Message Parser](projects/message-parser/README.MD) - Parses and serializes [HL7v2 Messaging messages][hl7v2]
 - [Intermediate Format](projects/message-intermediate/README.MD) - Transforms [HL7v2 Messaging messages][hl7v2] into our intermediate format and back again
 - [MLLP Reader and Writer](projects/mllp/README.md) - Read and write messages wrapped with the [Minimum Low Level Protocol (MLLP)][mllp]
+- [Clinical Messaging Client][projects/hl7-client/README.MD] - Functions for connecting to Hl7v2 Messaging servers and sending or receiving messages wrapped with the [Minimum Low Level Protocol (MLLP)][mllp]
 
 ## Development
 
@@ -96,7 +99,7 @@ We also provide a build target that will deploy a particular project out to Cloj
 
     clj -T:build deploy :project message-intermediate
 
-The version number used is set in the `deps.edn` file of the target project (under the `:library`, `:version`) keys. The Maven "group name" for every project is in the root `deps.clj` under the `:deploy`, `:group` key.
+The version number used is set in the `deps.edn` file of the root project `deps.edn` file (under the `:library`, `:version`) keys. The Maven "group name" used for every project the `:deploy`, `:group` key.
 
 Typically we use a "snapshot" version number during development (i.e. `0.11-SNAPSHOT`), when we have completed development we'll change that to `0.11`, deploy, and then move to the next snapshot version (`0.12-SNAPSHOT`).
 
